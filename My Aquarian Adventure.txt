@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Aquarian Adventure — Dhruv Singh</title>
+  <style>
+    body {font-family: Arial, sans-serif; background:#f8fbfc; color:#0b2540; margin:0; padding:0;}
+    header, footer {background:#0aa3c0; color:white; padding:20px; text-align:center;}
+    nav a {margin: 0 10px; color:white; text-decoration:none; font-weight:bold;}
+    nav a:hover {text-decoration: underline;}
+    section {padding:40px 20px; max-width:900px; margin:0 auto;}
+    h1, h2 {font-family: 'Verdana', sans-serif;}
+    .credits li {margin-bottom:6px;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Aquarian Adventure</h1>
+    <p>By Dhruv Singh</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#details">Details</a>
+      <a href="#credits">Credits</a>
+    </nav>
+  </header>  <section id="about">
+    <h2>About</h2>
+    <p>This website is about my adventures and personal projects. I explore ideas, creativity, and experiences from my perspective.</p>
+  </section>  <section id="details">
+    <h2>Details</h2>
+    <p>Here, I document my adventures, the challenges I face, and the discoveries I make. Every project is a step toward growth and understanding.</p>
+  </section>  <section id="credits">
+    <h2>Credits</h2>
+    <ul class="credits">
+      <li>Website Design & Content: Dhruv Singh</li>
+      <li>Images: Unsplash</li>
+      <li>Fonts: System default</li>
+    </ul>
+  </section>  <footer>
+    <p>&copy; 2025 Dhruv Singh. All rights reserved.</p>
+  </footer>
+</body>
+</html>
